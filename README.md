@@ -24,9 +24,9 @@ The Zed registry asks for a manual test at the exact commit submitted.
 2. In Zed, run `zed: install dev extension` and pick this folder. To try a local grammar, point `repository` in `extension.toml` to `file:///path/to/tree-sitter-gram` (and set it back before committing).
 3. Open a `.gram` recipe (the `editors/smoke/project/` folder of the monorepo has two) and check:
    - the language is **Gram** and the frontmatter, section titles, ingredients, quantities, timers and comments are colored;
-   - the outline (`outline: toggle` or the outline panel; command name to check) lists the sections by their title;
+   - the outline (`outline: toggle` or the outline panel) lists the sections by their title;
    - `editor: toggle comments` writes `// `;
-   - a broken recipe shows a diagnostic; completion after `@` offers ingredients; hover shows an ingredient's database name; `editor: format` formats (command name to check); rename works on a `&reference`;
+   - a broken recipe shows a diagnostic; completion after `@` offers ingredients; hover shows an ingredient's database name; `editor: format` formats; rename works on a `&reference`;
    - `zed: open log` shows the server started, with no error.
 4. Remove `gram-language-server` from the `PATH`, restart Zed: the extension installs the server from npm (only once 1.6.0 is published; before, it shows the "needs 1.6.0" message, which is also worth checking).
 
